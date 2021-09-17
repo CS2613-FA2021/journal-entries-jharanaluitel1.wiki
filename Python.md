@@ -12,13 +12,13 @@ print "Hello World!"
 ***
 
 ## Supported Paradigms
-Python is a high-level dynamic, object-oriented programming language. It is widely used for application development. The interesting thing about Python is there is no compilation step.
+Python is a high-level dynamic, object-oriented programming language. It is widely used for application development. 
 
-***
+
 
 ## Data Structures and Libraries
 
-***
+
 
 
 These are the data types of Python:
@@ -33,9 +33,10 @@ These are the data types of Python:
 
 [Reference](https://www.w3schools.com/python/python_datatypes.asp)
 
-***
+
 
 
 ## Under the Hood:
+The interesting thing about Python is there is no compilation step.
 
-***
+
