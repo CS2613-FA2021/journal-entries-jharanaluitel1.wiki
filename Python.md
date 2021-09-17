@@ -12,6 +12,7 @@ print "Hello World!"
 ***
 
 ## Supported Paradigms
+Python is a high-level dynamic, object-oriented programming language. It is widely used for application development. The interesting thing about Python is there is no compilation step.
 
 ***
 
