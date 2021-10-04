@@ -40,5 +40,5 @@ These are the data types of Python:
 The interesting thing about Python is there is no compilation step.
 
 
-##References:
+## References:
 To inherit in python: https://www.youtube.com/watch?v=H2SQrZK2nvM&t=461s&ab_channel=TechWithTim
