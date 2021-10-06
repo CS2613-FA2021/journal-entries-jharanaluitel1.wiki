@@ -1,6 +1,7 @@
 
 
 # Syntax & Semantics
+
 There are two types of values in JavaScript syntax:
 
 **a) Fixed Values:** It is also known as Literals. Here, the numbers can be written both with decimal and without decimal. Strings are written with double/single quotes.
