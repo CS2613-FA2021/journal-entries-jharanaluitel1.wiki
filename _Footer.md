@@ -29,6 +29,7 @@ a = 100;
 ```
 # Supported Paradigms
 
+
 # Data Structures and Libraries
 
 # Under-the-hood
