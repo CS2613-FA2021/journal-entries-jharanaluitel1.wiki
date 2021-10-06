@@ -1,8 +1,30 @@
 
 
-
 # Syntax & Semantics
+There are two types of values in JavaScript syntax:
 
+**a) Fixed Values:** It is also known as Literals. Here, the numbers can be written both with decimal and without decimal. Strings are written with double/single quotes.
+Example:
+
+NUMBER
+```
+10.50
+1001
+
+```
+STRING
+```
+"Jharana Luitel" / 'Jharana Luitel'
+```
+
+**B) Variable Values:** It is also known as variables. JavaScript uses variables to store data and it uses keywords like const, var, and let to declare variables. It uses '=' sign to assign values.
+
+Examples:
+```
+let a;
+
+a = 100;
+```
 # Supported Paradigms
 
 # Data Structures and Libraries
@@ -10,3 +32,5 @@
 # Under-the-hood
 
 # References
+
+- https://www.w3schools.com/js/js_syntax.asp
