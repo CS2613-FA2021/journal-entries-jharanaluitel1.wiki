@@ -51,7 +51,7 @@ different type to data types like:
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/UnderTheHood.png)
 
 
-
+ JavaScript is takes in our code and converts it into a machine-readable language.
 # References
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/References.png)
 
