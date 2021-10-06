@@ -34,6 +34,7 @@ a = 100;
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/DataStructure.png)
 
 # Under-the-hood
+![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/UnderTheHood.png)
 
 # References
 
