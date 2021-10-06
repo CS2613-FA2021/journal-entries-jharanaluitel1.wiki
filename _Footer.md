@@ -35,7 +35,15 @@ a = 100;
 
 Primitive data structures and data types are native to the programming language. 
 These include boolean, null, number, string, etc.
-Non-primitive data structures are not defined by the programming language but rather by the programmer. These include linear data structures, static data structures, and dynamic data structures, like queue and linked lists.
+Non-primitive data structures are not defined by the programming language but rather by the programmer. These include linear data structures, static data structures, and dynamic data structures, like queue and linked lists. There are 
+different type to data types like:
+
+1. Array
+2. Queues
+3. Linked List
+4. Trees
+5. Graphs
+6. Hash Tables/ Map
 
 # Under-the-hood
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/UnderTheHood.png)
