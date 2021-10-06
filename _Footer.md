@@ -1,6 +1,7 @@
 
 
 # Syntax & Semantics
+![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/java%20syntax.jpeg)
 
 There are two types of values in JavaScript syntax:
 
