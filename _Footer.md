@@ -37,5 +37,6 @@ a = 100;
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/UnderTheHood.png)
 
 # References
+![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/References.png)
 
 - https://www.w3schools.com/js/js_syntax.asp
