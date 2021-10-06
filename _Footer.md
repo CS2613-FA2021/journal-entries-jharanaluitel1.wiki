@@ -30,6 +30,8 @@ a = 100;
 # Supported Paradigms
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/support.png)
 
+JavaScript is a multi-paradigm scripting language, which means that it is very dynamic in nature and supports various types of programming styles, such as object-oriented, imperative, and functional programming.
+
 # Data Structures and Libraries
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/DataStructure.png)
 
