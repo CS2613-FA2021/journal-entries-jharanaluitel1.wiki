@@ -28,7 +28,7 @@ let a;
 a = 100;
 ```
 # Supported Paradigms
-
+![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/support.png)
 
 # Data Structures and Libraries
 
