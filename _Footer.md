@@ -50,6 +50,8 @@ different type to data types like:
 # Under-the-hood
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/UnderTheHood.png)
 
+
+
 # References
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/References.png)
 
