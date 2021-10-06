@@ -9,11 +9,11 @@ There are two types of values in JavaScript syntax:
 Example:
 
 NUMBER
-`
+```
 1.5
 200
 
-`
+```
 
 STRING
 ```
