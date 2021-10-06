@@ -52,6 +52,14 @@ different type to data types like:
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/UnderTheHood.png)
 
 JavaScript takes in the code and converts it into a machine-readable language. A JavaScript Engine is the one that takes in our code and converts it into a machine-readable language. It does more of a translator work, it simply translates our JS code to a language that a computer can understand. Without a JS Engine, the code you write is simply gibberish to a computer. And this is not only specific to JS, but every other programming language will also have an engine to make that gibberish meaningful to a computer.
+
+# Why JavaScript/ node.js?
+-Node.js is a runtime environment for executing JavaScript code
+- It is great for prototyping and agile development
+- Superfast and highly scalable
+- It cleaner and more consistent codebase
+- Large ecosystem of open-source libs
+
 # References
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/References.png)
 
