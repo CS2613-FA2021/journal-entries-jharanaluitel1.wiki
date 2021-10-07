@@ -63,7 +63,8 @@ JavaScript takes in the code and converts it into a machine-readable language. A
 - Large ecosystem of open-source libs
 
 # Asynchronous and Synchronous
--> Asynchronous is also known as non-blocking architecture. A single thread is used to handle multiple requests. Node applications are asynchronous by default
+-> Asynchronous is also known as non-blocking architecture. A single thread is used to handle multiple requests. Node applications are asynchronous by default.
+
 -> Synchronous is also known as blocking architecture. One thread will only handle one database due to this reason there might be a delay in services. This architecture does not utilize the resources efficiently.
 
 # References
