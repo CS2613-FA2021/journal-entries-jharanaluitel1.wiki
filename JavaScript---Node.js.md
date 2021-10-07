@@ -62,6 +62,10 @@ JavaScript takes in the code and converts it into a machine-readable language. A
 - It cleaner and more consistent codebase
 - Large ecosystem of open-source libs
 
+# Asynchronous and Synchronous
+-> Asynchronous is also known as non-blocking architecture. Single thread is used to handle multiple requests.
+-> Synchronous is also known as blocking architecture. One thread will only handle one database due to this reason there might be delay in services.
+
 # References
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/References.png)
 
