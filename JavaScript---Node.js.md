@@ -16,6 +16,9 @@ NUMBER
 ```
 
 STRING
+
+Strings are used to represent text. We can use single quotes, double quotes, or backticks for strings. For newline, you can use '\n\ . The backslash (\) is also known as escaping character.
+
 ```
 "Jharana Luitel" / 'Jharana Luitel'
 ```
