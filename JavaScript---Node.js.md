@@ -1,5 +1,7 @@
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/Javascript.png)
 
+JavaScript is a scripting or programming language that allows you to implement complex features on web pages. JavaScript is probably involved every time a web page does more than just sit there and display static information for you to look at like displaying timely content updates, interactive maps, animated 2D/3D graphics, scrolling video jukeboxes, etc. It is the third layer of the layer cake of standard web technologies.
+
 # Syntax & Semantics
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/java%20syntax.jpeg)
 
@@ -70,9 +72,24 @@ JavaScript takes in the code and converts it into a machine-readable language. A
 
 -> Synchronous is also known as blocking architecture. One thread will only handle one database due to this reason there might be a delay in services. This architecture does not utilize the resources efficiently.
 
+# Classes 
+
+- Classes are special functions. We can define a class using a class declaration. Example:
+
+``
+class Square {
+  constructor(height, width) {
+    this.height = height;
+    this.width = width;
+  }
+}
+``
+
+
 # References
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/References.png)
 
 - https://www.w3schools.com/js/js_syntax.asp
 - https://www.educative.io/blog/javascript-data-structures
 - https://blog.bitsrc.io/javascript-under-the-hood-632ccae06b27
+- https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps/What_is_JavaScript
