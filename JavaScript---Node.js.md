@@ -78,15 +78,10 @@ JavaScript takes in the code and converts it into a machine-readable language. A
 
 ``
 class Square {
-
   constructor(height, width) {
-
     this.height = height;
-
     this.width = width;
-
   }
-
 }
 
 ``
