@@ -33,6 +33,11 @@ let a;
 
 a = 100;
 ```
+
+Objects
+
+Objects, in JavaScript, are it’s the most important data type and forms the building blocks for modern JavaScript. These objects are quite different from JavaScript’s primitive data-types(Number, String, Boolean, null, undefined, and symbol) in the sense that while these primitive data-types all store a single value each (depending on their types).
+
 # Supported Paradigms
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/support.png)
 
@@ -74,7 +79,7 @@ JavaScript takes in the code and converts it into a machine-readable language. A
 
 # Classes 
 
-- Classes are special functions. We can define a class using a class declaration. Example:
+Classes are special functions. We can define a class using a class declaration. Example:
 
 ``
 class Square {
@@ -85,19 +90,11 @@ class Square {
 }
 ``
 
-Class body and method definitions
+Class body and method definitions: The body of a class is the part that is in curly brackets `` {} ``. This is where you define class members, such as methods or constructors.
 
-The body of a class is the part that is in curly brackets `` {} ``. This is where you define class members, such as methods or constructor.
+Strict mode: The body of a class is executed in strict mode, i.e., code written here is subject to stricter syntax for increased performance, some otherwise silent errors will be thrown, and certain keywords are reserved for future versions of ECMAScript.
 
-Strict mode
-
-The body of a class is executed in strict mode, i.e., code written here is subject to stricter syntax for increased performance, some otherwise silent errors will be thrown, and certain keywords are reserved for future versions of ECMAScript.
-
-Constructor
-
-The constructor method is a special method for creating and initializing an object created with a class. There can only be one special method with the name "constructor" in a class. A SyntaxError will be thrown if the class contains more than one occurrence of a constructor method.
-
-A constructor can use the super keyword to call the constructor of the super class.
+Constructor: The constructor method is a special method for creating and initializing an object created with a class. There can only be one special method with the name "constructor" in a class. A SyntaxError will be thrown if the class contains more than one occurrence of a constructor method. A constructor can use the super keyword to call the constructor of the super class.
 
 
 
@@ -108,3 +105,4 @@ A constructor can use the super keyword to call the constructor of the super cla
 - https://www.educative.io/blog/javascript-data-structures
 - https://blog.bitsrc.io/javascript-under-the-hood-632ccae06b27
 - https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps/What_is_JavaScript
+-
