@@ -85,6 +85,21 @@ class Square {
 }
 ``
 
+Class body and method definitions
+
+The body of a class is the part that is in curly brackets `` {} ``. This is where you define class members, such as methods or constructor.
+
+Strict mode
+
+The body of a class is executed in strict mode, i.e., code written here is subject to stricter syntax for increased performance, some otherwise silent errors will be thrown, and certain keywords are reserved for future versions of ECMAScript.
+
+Constructor
+
+The constructor method is a special method for creating and initializing an object created with a class. There can only be one special method with the name "constructor" in a class. A SyntaxError will be thrown if the class contains more than one occurrence of a constructor method.
+
+A constructor can use the super keyword to call the constructor of the super class.
+
+
 
 # References
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/References.png)
