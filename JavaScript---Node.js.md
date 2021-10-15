@@ -83,7 +83,6 @@ class Square {
     this.width = width;
   }
 }
-
 ``
 
 
