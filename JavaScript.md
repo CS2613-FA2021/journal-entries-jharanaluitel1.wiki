@@ -80,6 +80,34 @@ Some javascript libraries:
 JavaScript is a multi-paradigm scripting language, which means that it is very dynamic in nature and supports various types of programming styles, such as object-oriented, imperative, and functional programming. It supports both object-oriented programming with inheritance as well as functional programming.
 In functional programming, we declare what we want to happen and there are no loops or conditional statements. There are filters and operations on data as a whole. One example of declarative programming is SQL.
 
+Object-oriented Programming: Object-Oriented Programming is a way of writing code that allows you to create different objects from a common object. The common object is usually called a blueprint while the created objects are called instances. is about structuring code when you have multiple levels of blueprints. Examples can be inheritance. It also uses encapsulation, which is where you hide certain pieces of information within the object so they’re not accessible.
+
+```
+//constructor function
+
+function Human (firstName, lastName) {
+  this.firstName = firstName
+  this.lastName = lastName
+}
+
+```
+
+
+Functional Programming: Functional Programming is a programming paradigm where you mostly construct and structure your code using functions. These functions take input which is called as arguments then show the output based on the inputs being taken which, given the same input always results in the same output.
+
+Example: 
+
+```
+function executeFunctions(x, y) {
+   const add = (x, y) => x + y;
+   const subtract = (x, y) => x — y;
+   console.log(`sum: ${add(x,y)}`);
+   console.log(`difference: ${subtract(x,y)}`);
+}
+
+```
+
+
 # Data Structures and Libraries
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/DataStructure.png)
 
@@ -211,6 +239,10 @@ a current scenario that is being single-threaded. That means it can only execute
 
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/JS%20Engine.png)
 
+Javascript Engine:
+
+![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/engine.png)
+
 # Why JavaScript/ node.js?
 -Node.js is a runtime environment for executing JavaScript code
 - It is great for prototyping and agile development
@@ -252,3 +284,4 @@ Constructor: The constructor method is a special method for creating and initial
 - https://blog.bitsrc.io/javascript-under-the-hood-632ccae06b27
 - https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps/What_is_JavaScript
 - https://www.freecodecamp.org/news/javascript-hash-table-associative-array-hashing-in-js/
+- https://css-tricks.com/the-flavors-of-object-oriented-programming-in-javascript/
