@@ -55,6 +55,10 @@ different type to data types like:
 1. Array
 2. Queues
 3. Linked List
+
+The LinkedList class is a collection that can contain many objects of the same type, just like the ArrayList. It is a dynamic data structure. In the simplest form, each node is composed of data and references to the next node in the sequence. In other words, there is link to the next node. Linked List allocates and deallocates memory at run-time itself so memory is well utilized. It is easier to do insertion function and deletion function. It is easier to 
+implement linear data structures using the linked list like a stack, queue.
+
 4. Trees
 5. Graphs
 6. Hash Tables/ Map
