@@ -109,9 +109,63 @@ node addNode(node head, int value) {
 }
 ```
 
-4. Trees
-5. Graphs
-6. Hash Tables/ Map
+4. Trees: A tree data structure can be defined recursively (locally) as a collection of nodes (starting at a root node), where each node is a data structure consisting of a value, together with a list of references to nodes (the "children"), with the constraints that no reference is duplicated, and none points to the root.
+
+![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/dom-tree.png)
+
+Here are some properties of trees:
+
+The top-most node is called the root.
+- A node without children is called a leaf node or terminal node.
+- The height (h) of the tree is the distance (edge count) between the farthest leaf to the root.
+- Depth or level of a node is the distance between the root and the node in question.
+
+Example:
+
+```
+class TreeNode {
+  constructor(value) {
+    this.value = value;
+    this.descendants = [];
+  }
+}
+
+```
+
+5. Graphs: A graph data structure consists of a finite (and possibly mutable) set of vertices or nodes or points, together with a set of unordered pairs of these vertices for an undirected graph or a set of ordered pairs for a directed graph. These pairs are known as edges, arcs, or lines for an undirected graph and as arrows, directed edges directed arcs or directed lines for a directed graph. The vertices may be part of the graph structure or may be external entities represented by integer indices or references.
+
+![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/graph1.png)
+
+```
+class Graph {
+  constructor() {
+    this.adjacencyList = {};
+  }
+  addVertex(vertex) {
+    if (!this.adjacencyList[vertex]) {
+      this.adjacencyList[vertex] = [];
+    }
+  }
+
+```
+
+6. Hash Tables/ Map: A hash table (hash map) is a data structure that implements an associative array abstract data type, a structure that can map keys to values. A hash table uses a hash function to compute an index into an array of buckets or slots, from which the desired value can be found.
+
+![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/1.png)
+
+JavaScript's Object type is a special kind of Hash Table implementation for two reasons:
+
+- It has properties added by the Object class. Keys you input may conflict and overwrite default properties inherited from the class.
+- The size of the Hash Table is not tracked. You need to manually count how many properties are defined by the programmer instead of inherited from the prototype.
+
+```
+let obj = {
+  Nathan: "555-0182",
+  Jane: "315-0322"
+}
+
+
+```
 
 # Under-the-hood
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/UnderTheHood.png)
@@ -161,4 +215,4 @@ Constructor: The constructor method is a special method for creating and initial
 - https://www.educative.io/blog/javascript-data-structures
 - https://blog.bitsrc.io/javascript-under-the-hood-632ccae06b27
 - https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps/What_is_JavaScript
--
+- https://www.freecodecamp.org/news/javascript-hash-table-associative-array-hashing-in-js/
