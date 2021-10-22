@@ -38,6 +38,31 @@ Objects
 
 Objects, in JavaScript, are it’s the most important data type and forms the building blocks for modern JavaScript. These objects are quite different from JavaScript’s primitive data-types(Number, String, Boolean, null, undefined, and symbol) in the sense that while these primitive data-types all store a single value each (depending on their types).
 
+- Null: A null value represents a reference that points, generally intentionally, to a nonexistent or invalid object or address. The meaning of a null reference varies among language implementations.
+
+```
+typeof null === 'object' 
+
+```
+- Undefined: Undefined is a primitive value automatically assigned to variables that have just been declared, or to formal arguments for which there are no actual arguments.
+
+```
+var x;
+console.log("x's value is", x) 
+
+```
+
+- Boolean: The Boolean object is an object wrapper for a boolean value. The value passed as the first parameter is converted to a boolean value, if necessary. If the value is omitted or is 0, -0, null, false, NaN, undefined, or the empty string (""), the object has an initial value of false. All other values, including any object, an empty array ([]), or the string "false", create an object with an initial value of true.
+
+- Symbol: A symbol is a built-in object whose constructor returns a symbol primitive — also called a Symbol value or just a Symbol — that’s guaranteed to be unique.
+
+```
+let sym1 = Symbol()
+let sym2 = Symbol('foo')
+let sym3 = Symbol('foo')
+
+```
+
 # Supported Paradigms
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/support.png)
 
