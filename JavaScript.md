@@ -52,10 +52,40 @@ These include boolean, null, number, string, etc.
 Non-primitive data structures are not defined by the programming language but rather by the programmer. These include linear data structures, static data structures, and dynamic data structures, like queue and linked lists. There are 
 the different type to data types like:
 
-1. Array
+1. Array: The JavaScript Array class is a global object that is used in the construction of arrays; which are high-level, list-like objects. An array's length can change at any time, and data can be stored at non-contiguous locations in the array, JavaScript arrays are not guaranteed to be dense; this depends on how the programmer chooses to use them.
+
+![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/array.gif)
+
+```
+let fruits = ['Apple', 'Banana']
+
+console.log(fruits.length)
+```
 
 2. Queues: A queue is an ordered list of elements where an element is inserted at the end of the queue and is removed from the front of the queue. A queue has two main operations involving inserting a new element and removing an existing element. Enqueue means insertion, whereas dequeue means deletion. The enqueue operation inserts an element at the end of the queue, whereas the dequeue operation removes an element from the front of a queue.
 
+![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/Queue.png)
+
+```
+function Queue() {
+   this.elements = [];
+}
+```
+Enqueue():
+
+```
+Queue.prototype.enqueue = function (e) {
+   this.elements.push(e);
+};
+```
+
+Dequeue():
+
+```
+Queue.prototype.dequeue = function () {
+    return this.elements.shift();
+};
+```
 
 3. Linked List: The LinkedList class is a collection that can contain many objects of the same type, just like the ArrayList. It is a dynamic data structure. In the simplest form, each node is composed of data and references to the next node in the sequence. In other words, there is a link to the next node. Linked List allocates and deallocates memory at run-time itself so memory is well utilized. It is easier to do insertion function and deletion function. It is easier to implement linear data structures using the linked list like a stack, queue.
 
