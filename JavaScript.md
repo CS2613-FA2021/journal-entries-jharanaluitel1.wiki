@@ -50,14 +50,31 @@ In functional programming, we declare what we want to happen and there are no lo
 Primitive data structures and data types are native to the programming language. 
 These include boolean, null, number, string, etc.
 Non-primitive data structures are not defined by the programming language but rather by the programmer. These include linear data structures, static data structures, and dynamic data structures, like queue and linked lists. There are 
-different type to data types like:
+the different type to data types like:
 
 1. Array
 2. Queues
-3. Linked List
+3. Linked List: The LinkedList class is a collection that can contain many objects of the same type, just like the ArrayList. It is a dynamic data structure. In the simplest form, each node is composed of data and references to the next node in the sequence. In other words, there is a link to the next node. Linked List allocates and deallocates memory at run-time itself so memory is well utilized. It is easier to do insertion function and deletion function. It is easier to implement linear data structures using the linked list like a stack, queue.
 
-The LinkedList class is a collection that can contain many objects of the same type, just like the ArrayList. It is a dynamic data structure. In the simplest form, each node is composed of data and references to the next node in the sequence. In other words, there is link to the next node. Linked List allocates and deallocates memory at run-time itself so memory is well utilized. It is easier to do insertion function and deletion function. It is easier to 
-implement linear data structures using the linked list like a stack, queue.
+![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/linkedlist.png)
+```
+node addNode(node head, int value) {
+    node temp, p; // declare two nodes temp and p
+    temp = createNode(); // assume createNode creates a new node with data = 0 and next pointing to NULL.
+    temp->data = value; // add element's value to data part of node
+    if (head == NULL) {
+        head = temp;     // when linked list is empty
+    }
+    else {
+        p = head; // assign head to p 
+        while (p->next != NULL) {
+            p = p->next; // traverse the list until p is the last node. The last node always points to NULL.
+        }
+        p->next = temp; // Point the previous last node to the new node created.
+    }
+    return head;
+}
+```
 
 4. Trees
 5. Graphs
