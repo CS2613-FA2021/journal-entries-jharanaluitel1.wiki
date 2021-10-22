@@ -63,6 +63,17 @@ let sym3 = Symbol('foo')
 
 ```
 
+Some javascript libraries:
+
+- Lodash library.
+- Algolia Places library.
+- Anime.js library.
+- Animate On Scroll library.
+- jQuery library.
+- React library.
+- D3.js library.
+- Underscore library.
+
 # Supported Paradigms
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/support.png)
 
