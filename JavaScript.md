@@ -246,6 +246,10 @@ Some javascript libraries:
 - D3.js library.
 - Underscore library.
 
+***
+
+# Under the Hood
+
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/UnderTheHood.png)
 
 ***
@@ -330,6 +334,9 @@ It was my first time using javascript. Initially, when I started the assignment 
 
 In conclusion, javascript is a popular, versatile language. It is mostly used for web development and if you can to get into front-end development. JavaScript allows us to build highly responsive user interfaces, prevent frustrating page reloads, and even fix support issues for CSS. It gives the ability to create rich interfaces. It plays nicely with other languages and can be used in a huge variety of applications. One of the disadvantages is javascript code executes on the users’ computer, in some cases, it can be exploited for malicious purposes. It also only supports single inheritance
 
+
+***
+# References
 
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/References.png)
 
