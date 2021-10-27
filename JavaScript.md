@@ -244,8 +244,8 @@ Javascript Engine:
 
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/engine.png)
 
-# Why JavaScript/ node.js?
--Node.js is a runtime environment for executing JavaScript code
+# Why Node.js?
+ Node.js is a runtime environment for executing JavaScript code
 - It is great for prototyping and agile development
 - Superfast and highly scalable
 - It cleaner and more consistent codebase
@@ -295,12 +295,24 @@ XMLHttpRequest (XHR) is an API in the form of an object whose methods transfer d
 3. Receive data from a server  - after the page has loaded
 4. Send data to a server - in the background
 
-In order to create XMLHttpRequest object:
+In order to **create** XMLHttpRequest object:
 
 ```
 var xhttp = new XMLHttpRequest();
+```
+
+The responseText property returns the server response as a text string. The text string can be used to update a web page:
 
 ```
+document.getElementById("test").innerHTML = xhttp.responseText;
+```
+
+#Conclusion & my final thoughts
+
+It was my first time using javascript. Initially, when I started the assignment I was quite intimidated by the new algorithms. I found it challenging to grasp asynchronous and synchronous, Https Request concepts. But, javascript syntax is really similar to java's syntax so it was not that bad. I found javascript quite useful as it is one of the popular languages and I can use it in the future.
+
+In conclusion, javascript is a versatile language. It is mostly used for web development and if you can to get into front-end development. JavaScript allows us to build highly responsive user interfaces, prevent frustrating page reloads, and even fix support issues for CSS. 
+
 
 
 # References
