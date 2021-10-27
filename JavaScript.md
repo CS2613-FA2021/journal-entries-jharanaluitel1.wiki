@@ -65,6 +65,9 @@ let sym3 = Symbol('foo')
 
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/support.png)
 
+***
+
+
 JavaScript is a multi-paradigm scripting language, which means that it is very dynamic in nature and supports various types of programming styles, such as object-oriented, imperative, and functional programming. It supports both object-oriented programming with inheritance as well as functional programming.
 In functional programming, we declare what we want to happen and there are no loops or conditional statements. There are filters and operations on data as a whole. One example of declarative programming is SQL.
 
@@ -96,6 +99,9 @@ function executeFunctions(x, y) {
 ```
 
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/DataStructure.png)
+
+***
+
 
 Primitive data structures and data types are native to the programming language. 
 These include boolean, null, number, string, etc.
@@ -230,6 +236,9 @@ Some javascript libraries:
 
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/UnderTheHood.png)
 
+***
+
+
 JavaScript takes in the code and converts it into a machine-readable language. A JavaScript Engine is the one that takes in our code and converts it into a machine-readable language. It does more of a translator work, it simply translates our JS code to a language that a computer can understand. Without a JS Engine, the code you write is simply gibberish to a computer. And this is not only specific to JS, but every other programming language will also have an engine to make that gibberish meaningful to a computer.
 a current scenario that is being single-threaded. That means it can only execute one code at a time. This means any part of code that takes longer or forever to execute will block everything that needs to be executed after that.
 
@@ -283,6 +292,7 @@ Constructor: The constructor method is a special method for creating and initial
 ***
 
 # Https Request
+
 XMLHttpRequest (XHR) is an API in the form of an object whose methods transfer data between a web browser and a web server. The full form of API is Application Programming Interface. Websites need to obtain data by making API calls from JavaScript. This typically requires passing an API key with each request. Calling an API from JavaScript means that any API key needs to be in the JavaScript code. API keys are used to prevent malicious use or abuse of the API. A return value of an HTTP request will be in the form of a JSON object. The JSON object contains methods for parsing JavaScript Object Notation (JSON) and converting values to JSON. JSON is used to read data from a web server and display the data on a web page. A request made via `XMLHttpRequest` can fetch the data in two ways: asynchronously or synchronously. If the argument has 'async' true or not specified, the XMLHttpRequest is processed asynchronously, otherwise, the process is handled synchronously. The XMLHttpRequest object is useful for the following reason:
 
 1. Update a web page without reloading the page
@@ -310,6 +320,9 @@ In conclusion, javascript is a popular, versatile language. It is mostly used fo
 
 
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/References.png)
+
+***
+
 
 - https://www.w3schools.com/js/js_syntax.asp
 - https://www.educative.io/blog/javascript-data-structures
