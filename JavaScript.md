@@ -25,7 +25,7 @@ Strings are used to represent text. We can use single quotes, double quotes, or 
 "Jharana Luitel" / 'Jharana Luitel'
 ```
 
-**B) Variable Values:** It is also known as variables. JavaScript uses variables to store data and it uses keywords like const, var, and let to declare variables. It uses '=' sign to assign values.
+**B) Variable Values:** It is also known as variables. Variables are declared dynamically. JavaScript uses variables to store data and it uses keywords like const, var, and let to declare variables. It uses '=' sign to assign values.
 
 Examples:
 ```
@@ -62,17 +62,6 @@ let sym2 = Symbol('foo')
 let sym3 = Symbol('foo')
 
 ```
-
-Some javascript libraries:
-
-- Lodash library.
-- Algolia Places library.
-- Anime.js library.
-- Animate On Scroll library.
-- jQuery library.
-- React library.
-- D3.js library.
-- Underscore library.
 
 # Supported Paradigms
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/support.png)
@@ -231,6 +220,18 @@ let obj = {
 
 ```
 
+Some javascript libraries:
+
+- Lodash library.
+- Algolia Places library.
+- Anime.js library.
+- Animate On Scroll library.
+- jQuery library.
+- React library.
+- D3.js library.
+- Underscore library.
+
+
 # Under-the-hood
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/UnderTheHood.png)
 
@@ -281,9 +282,25 @@ Constructor: The constructor method is a special method for creating and initial
 1.  Java code must be compiled whereas JavaScript code is all-text.
 2.  It creates applications that run in a virtual machine or browser whereas JavaScript code is run on a browser only
 3.  Java is an object-oriented programming language whereas JavaScript is specifically an OOP scripting language.
-4.  Java is typically used for all server-side development whereas Javascript is reserved for developing client-side scripts for functions like validation and interactivity
+4.  Java is typically used for all server-side development whereas Javascript is reserved for developing client-side scripts for functions like validation and interactivity.
+5.  Java requires semi-colons ';' whereas in JavaScript semi-colon is not mandatory, it is only used for readable purposes.
 
 ***
+
+# Https Request
+XMLHttpRequest (XHR) is an API in the form of an object whose methods transfer data between a web browser and a web server. A request made via `XMLHttpRequest` can fetch the data in two ways: asynchronously or synchronously. If the argument has 'async' true or not specified, the XMLHttpRequest is processed asynchronously, otherwise, the process is handled synchronously. The XMLHttpRequest object is useful for the following reason:
+
+1. Update a web page without reloading the page
+2. Request data from a server - after the page has loaded
+3. Receive data from a server  - after the page has loaded
+4. Send data to a server - in the background
+
+In order to create XMLHttpRequest object:
+
+```
+var xhttp = new XMLHttpRequest();
+
+```
 
 
 # References
