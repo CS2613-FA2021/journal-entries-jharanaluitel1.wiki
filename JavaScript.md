@@ -311,7 +311,7 @@ document.getElementById("test").innerHTML = xhttp.responseText;
 
 It was my first time using javascript. Initially, when I started the assignment I was quite intimidated by the new algorithms. I found it challenging to grasp asynchronous and synchronous, Https Request concepts. But, javascript syntax is really similar to java's syntax so it was not that bad. I found javascript quite useful as it is one of the popular languages and I can use it in the future.
 
-In conclusion, javascript is a popular, versatile language. It is mostly used for web development and if you can to get into front-end development. JavaScript allows us to build highly responsive user interfaces, prevent frustrating page reloads, and even fix support issues for CSS. It gives the ability to create rich interfaces. It plays nicely with other languages and can be used in a huge variety of applications. One of the disadvantages is javascript code executes on the users’ computer, in some cases, it can be exploited for malicious purposes.
+In conclusion, javascript is a popular, versatile language. It is mostly used for web development and if you can to get into front-end development. JavaScript allows us to build highly responsive user interfaces, prevent frustrating page reloads, and even fix support issues for CSS. It gives the ability to create rich interfaces. It plays nicely with other languages and can be used in a huge variety of applications. One of the disadvantages is javascript code executes on the users’ computer, in some cases, it can be exploited for malicious purposes. It also only supports single inheritance
 
 
 # References
