@@ -288,7 +288,7 @@ Constructor: The constructor method is a special method for creating and initial
 ***
 
 # Https Request
-XMLHttpRequest (XHR) is an API in the form of an object whose methods transfer data between a web browser and a web server. A request made via `XMLHttpRequest` can fetch the data in two ways: asynchronously or synchronously. If the argument has 'async' true or not specified, the XMLHttpRequest is processed asynchronously, otherwise, the process is handled synchronously. The XMLHttpRequest object is useful for the following reason:
+XMLHttpRequest (XHR) is an API in the form of an object whose methods transfer data between a web browser and a web server. Websites need to obtain data by making API calls from JavaScript. This typically requires passing an API key with each request. Calling an API from JavaScript means that any API key needs to be in the JavaScript code. API keys are used to prevent malicious use or abuse of the API. The JSON object contains methods for parsing JavaScript Object Notation (JSON) and converting values to JSON. A request made via `XMLHttpRequest` can fetch the data in two ways: asynchronously or synchronously. If the argument has 'async' true or not specified, the XMLHttpRequest is processed asynchronously, otherwise, the process is handled synchronously. The XMLHttpRequest object is useful for the following reason:
 
 1. Update a web page without reloading the page
 2. Request data from a server - after the page has loaded
@@ -307,12 +307,11 @@ The responseText property returns the server response as a text string. The text
 document.getElementById("test").innerHTML = xhttp.responseText;
 ```
 
-#Conclusion & my final thoughts
+# Conclusion & my final thoughts
 
 It was my first time using javascript. Initially, when I started the assignment I was quite intimidated by the new algorithms. I found it challenging to grasp asynchronous and synchronous, Https Request concepts. But, javascript syntax is really similar to java's syntax so it was not that bad. I found javascript quite useful as it is one of the popular languages and I can use it in the future.
 
-In conclusion, javascript is a versatile language. It is mostly used for web development and if you can to get into front-end development. JavaScript allows us to build highly responsive user interfaces, prevent frustrating page reloads, and even fix support issues for CSS. 
-
+In conclusion, javascript is a popular, versatile language. It is mostly used for web development and if you can to get into front-end development. JavaScript allows us to build highly responsive user interfaces, prevent frustrating page reloads, and even fix support issues for CSS. It gives the ability to create rich interfaces. It plays nicely with other languages and can be used in a huge variety of applications. One of the disadvantages is javascript code executes on the users’ computer, in some cases, it can be exploited for malicious purposes.
 
 
 # References
