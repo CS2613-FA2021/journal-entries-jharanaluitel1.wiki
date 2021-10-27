@@ -63,7 +63,6 @@ let sym3 = Symbol('foo')
 
 ```
 
-# Supported Paradigms
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/support.png)
 
 JavaScript is a multi-paradigm scripting language, which means that it is very dynamic in nature and supports various types of programming styles, such as object-oriented, imperative, and functional programming. It supports both object-oriented programming with inheritance as well as functional programming.
@@ -96,8 +95,6 @@ function executeFunctions(x, y) {
 
 ```
 
-
-# Data Structures and Libraries
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/DataStructure.png)
 
 Primitive data structures and data types are native to the programming language. 
@@ -231,8 +228,6 @@ Some javascript libraries:
 - D3.js library.
 - Underscore library.
 
-
-# Under-the-hood
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/UnderTheHood.png)
 
 JavaScript takes in the code and converts it into a machine-readable language. A JavaScript Engine is the one that takes in our code and converts it into a machine-readable language. It does more of a translator work, it simply translates our JS code to a language that a computer can understand. Without a JS Engine, the code you write is simply gibberish to a computer. And this is not only specific to JS, but every other programming language will also have an engine to make that gibberish meaningful to a computer.
@@ -314,7 +309,6 @@ It was my first time using javascript. Initially, when I started the assignment 
 In conclusion, javascript is a popular, versatile language. It is mostly used for web development and if you can to get into front-end development. JavaScript allows us to build highly responsive user interfaces, prevent frustrating page reloads, and even fix support issues for CSS. It gives the ability to create rich interfaces. It plays nicely with other languages and can be used in a huge variety of applications. One of the disadvantages is javascript code executes on the users’ computer, in some cases, it can be exploited for malicious purposes. It also only supports single inheritance
 
 
-# References
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/References.png)
 
 - https://www.w3schools.com/js/js_syntax.asp
