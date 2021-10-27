@@ -2,8 +2,14 @@
 
 JavaScript is a scripting or programming language that allows you to implement complex features on web pages. JavaScript is probably involved every time a web page does more than just sit there and display static information for you to look at like displaying timely content updates, interactive maps, animated 2D/3D graphics, scrolling video jukeboxes, etc. It is the third layer of the layer cake of standard web technologies.
 
+
+***
+
 # Syntax & Semantics
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/java%20syntax.jpeg)
+
+
+***
 
 There are two types of values in JavaScript syntax:
 
@@ -63,6 +69,8 @@ let sym3 = Symbol('foo')
 
 ```
 
+***
+# Supported Paradigms
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/support.png)
 
 ***
@@ -97,6 +105,10 @@ function executeFunctions(x, y) {
 }
 
 ```
+
+***
+
+# Data Structure and Libraries
 
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/DataStructure.png)
 
