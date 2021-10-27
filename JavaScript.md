@@ -288,7 +288,7 @@ Constructor: The constructor method is a special method for creating and initial
 ***
 
 # Https Request
-XMLHttpRequest (XHR) is an API in the form of an object whose methods transfer data between a web browser and a web server. Websites need to obtain data by making API calls from JavaScript. This typically requires passing an API key with each request. Calling an API from JavaScript means that any API key needs to be in the JavaScript code. API keys are used to prevent malicious use or abuse of the API. The JSON object contains methods for parsing JavaScript Object Notation (JSON) and converting values to JSON. A request made via `XMLHttpRequest` can fetch the data in two ways: asynchronously or synchronously. If the argument has 'async' true or not specified, the XMLHttpRequest is processed asynchronously, otherwise, the process is handled synchronously. The XMLHttpRequest object is useful for the following reason:
+XMLHttpRequest (XHR) is an API in the form of an object whose methods transfer data between a web browser and a web server. The full form of API is Application Programming Interface. Websites need to obtain data by making API calls from JavaScript. This typically requires passing an API key with each request. Calling an API from JavaScript means that any API key needs to be in the JavaScript code. API keys are used to prevent malicious use or abuse of the API. A return value of an HTTP request will be in the form of a JSON object. The JSON object contains methods for parsing JavaScript Object Notation (JSON) and converting values to JSON. JSON is used to read data from a web server and display the data on a web page. A request made via `XMLHttpRequest` can fetch the data in two ways: asynchronously or synchronously. If the argument has 'async' true or not specified, the XMLHttpRequest is processed asynchronously, otherwise, the process is handled synchronously. The XMLHttpRequest object is useful for the following reason:
 
 1. Update a web page without reloading the page
 2. Request data from a server - after the page has loaded
@@ -307,7 +307,7 @@ The responseText property returns the server response as a text string. The text
 document.getElementById("test").innerHTML = xhttp.responseText;
 ```
 
-# Conclusion & my final thoughts
+# Conclusion & My final thoughts
 
 It was my first time using javascript. Initially, when I started the assignment I was quite intimidated by the new algorithms. I found it challenging to grasp asynchronous and synchronous, Https Request concepts. But, javascript syntax is really similar to java's syntax so it was not that bad. I found javascript quite useful as it is one of the popular languages and I can use it in the future.
 
