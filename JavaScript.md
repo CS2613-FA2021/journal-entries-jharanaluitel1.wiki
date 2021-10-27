@@ -204,7 +204,7 @@ class Graph {
 
 6. Hash Tables/ Map: A hash table (hash map) is a data structure that implements an associative array abstract data type, a structure that can map keys to values. A hash table uses a hash function to compute an index into an array of buckets or slots, from which the desired value can be found.
 
-![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/1.png)
+![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/hashtable.png)
 
 JavaScript's Object type is a special kind of Hash Table implementation for two reasons:
 
