@@ -270,10 +270,20 @@ class Square {
 
 Class body and method definitions: The body of a class is the part that is in curly brackets `` {} ``. This is where you define class members, such as methods or constructors.
 
-Strict mode: The body of a class is executed in strict mode, i.e., code written here is subject to stricter syntax for increased performance, some otherwise silent errors will be thrown, and certain keywords are reserved for future versions of ECMAScript.
+Strict mode: The body of a class is executed in strict mode, i.e., code written here is subject to the stricter syntax for increased performance, some otherwise silent errors will be thrown, and certain keywords are reserved for future versions of ECMAScript.
 
-Constructor: The constructor method is a special method for creating and initializing an object created with a class. There can only be one special method with the name "constructor" in a class. A SyntaxError will be thrown if the class contains more than one occurrence of a constructor method. A constructor can use the super keyword to call the constructor of the super class.
+Constructor: The constructor method is a special method for creating and initializing an object created with a class. There can only be one special method with the name "constructor" in a class. A SyntaxError will be thrown if the class contains more than one occurrence of a constructor method. A constructor can use the super keyword to call the constructor of the superclass.
 
+# Difference between Java and Javascript
+
+***
+
+1.  Java code must be compiled whereas JavaScript code is all-text.
+2.  It creates applications that run in a virtual machine or browser whereas JavaScript code is run on a browser only
+3.  Java is an object-oriented programming language whereas JavaScript is specifically an OOP scripting language.
+4.  Java is typically used for all server-side development whereas Javascript is reserved for developing client-side scripts for functions like validation and interactivity
+
+***
 
 
 # References
@@ -284,4 +294,4 @@ Constructor: The constructor method is a special method for creating and initial
 - https://blog.bitsrc.io/javascript-under-the-hood-632ccae06b27
 - https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps/What_is_JavaScript
 - https://www.freecodecamp.org/news/javascript-hash-table-associative-array-hashing-in-js/
-- https://css-tricks.com/the-flavors-of-object-oriented-programming-in-javascript/
+- https://css-tricks.com/the-flavors-of-object-oriented-programming-in-javascript/1. 
