@@ -86,11 +86,13 @@ The two procedures string->uninterned-symbol and gensym generate uninterned symb
 
   v : any/c
 ```
-  
+https://docs.racket-lang.org/reference/symbols.html
   
 # Under the Hood
 
+# Why Racket
 
+Racket is Language- Oriented Program. Racket is ideal for LOP because of its macro system. Macros are indis­pens­able for making languages because they make compiler-style code trans­for­ma­tions easy. Racket’s macro system is better than any other.
 
 # References
 - https://en.wikipedia.org/wiki/Racket_(programming_language)
