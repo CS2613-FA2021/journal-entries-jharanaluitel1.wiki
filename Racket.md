@@ -81,11 +81,11 @@ Characters range over Unicode scalar values, which includes characters whose val
 
 The two procedures string->uninterned-symbol and gensym generate uninterned symbols, i.e., symbols that are not eq?, eqv?, or equal? to any other symbol, although they may print the same as other symbols.
 
-```
+```` python
 (symbol? v) → boolean?
 
-  v : any/c
-```
+  v: any/c
+````
 https://docs.racket-lang.org/reference/symbols.html
   
 # Under the Hood
