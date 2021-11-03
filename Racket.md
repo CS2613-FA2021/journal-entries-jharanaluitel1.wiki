@@ -4,10 +4,10 @@ Racket is a general-purpose, multi-paradigm programming language based on the Sc
 
 # Syntax & Semantics
 
-```
+`
 #lang racket
 "Hello, World!"
-```
+`
 ```
 definition -->  < def > = (define (< var > < var > ... < var >) < exp >))
 
