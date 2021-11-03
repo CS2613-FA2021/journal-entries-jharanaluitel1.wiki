@@ -4,10 +4,10 @@ Racket is a general-purpose, multi-paradigm programming language based on the Sc
 
 # Syntax & Semantics
 
-`
+````racket
 #lang racket
 "Hello, World!"
-`
+````
 ```
 definition -->  < def > = (define (< var > < var > ... < var >) < exp >))
 
@@ -17,7 +17,7 @@ expression --> < exp > =	 < var >
 			|( < var > <exp > ... < exp > )	|(cond ( < exp > < exp < ) ... ( < exp > < exp > ))
 			|(cond ( < exp > < exp > ) .. else < exp > ))
 
-```
+``` 
 Expression examples
 	Symbol	---> 'all 
 	variable --->	x
@@ -41,12 +41,12 @@ _ The following are not expressions (even if they look like expressions):_
   1. Equality
 Equality is the concept of whether two values are “the same.” Racket supports a few different kinds of equality by default, though equal? is preferred for most use cases.
 
-```
+```` racket
 (equal? v1 v2) → boolean?
 
   v1 : any/c
   v2 : any/c
-```
+````
 
   2. Booleans
 True and false booleans are represented by the values #t and #f, respectively, though operations that depend on a boolean value typically treat anything other than #f as true. The #t value is always eq? to itself, and #f is always eq? to itself.
