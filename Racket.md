@@ -1,6 +1,6 @@
 Racket
 
-Racket is a general-purpose, multi-paradigm programming language based on the Scheme dialect of Lisp. It is designed as a platform for programming language design and implementation. In addition to the core Racket language, Racket is also used to refer to the family of programming languages and a set of tools supporting development on and with Racket. Racket is also used for scripting, computer science education, and research.
+Racket is a general-purpose, multi-paradigm programming language based on the Scheme dialect of Lisp. It is designed as a platform for programming language design and implementation. In addition to the core Racket language, Racket is also used to refer to the family of programming languages and a set of tools supporting development on and with Racket. Racket is also used for scripting, computer science education, and research. It is a lexically scoped language, which means that whenever an identifier is used as an expression, something in the textual environment of the expression determines the identifier’s binding.
 
 # Syntax & Semantics
 
