@@ -90,18 +90,18 @@ Language-oriented program­ming (aka LOP) is the idea of solving a program­ming
 
 Racket supports imperative programming with a mutable state. Typed Racket allows mutable variables, but does not use them.
 
-Mutable Vectors  
+a) Mutable Vectors  
 
 ```racket
 (: vector-set! : (All (a) (Vectorof a) Integer a -> Void))
 ``` 
-Sequencing operations
+b) Sequencing operations
 
 ```racket
 (begin exp1 exp2 ... expn)
 ```
 
-Mutable structs
+c) Mutable structs
 
 ```
 (define-struct Pt
@@ -109,7 +109,7 @@ Mutable structs
   #:mutable)
 ```
 
-Input/Output
+d) Input/Output
 
 ```
 (: read-line : -> (U String EOF))
