@@ -1,8 +1,15 @@
-Racket
+![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/R1.png)
+
+***
+
 
 Racket is a general-purpose, multi-paradigm programming language based on the Scheme dialect of Lisp. It is designed as a platform for programming language design and implementation. In addition to the core Racket language, Racket is also used to refer to the family of programming languages and a set of tools supporting development on and with Racket. Racket is also used for scripting, computer science education, and research. It is a lexically scoped language, which means that whenever an identifier is used as an expression, something in the textual environment of the expression determines the identifier’s binding.
 
-# Syntax & Semantics
+# Syntax and Semantics
+![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/R2.png)
+
+***
+
 
 ````racket
 #lang racket
@@ -151,8 +158,11 @@ The two procedures string->uninterned-symbol and gensym generate uninterned symb
 
   v: any/c
 ````
-
 # Supported Paradigms
+
+![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/R3.png)
+
+***
 
 The supported paradigms of Racket are:
  - Functional programming
@@ -237,6 +247,11 @@ d) Input/Output
 ```
 
 # Data Structure and Libraries
+
+![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/R4.png)
+
+***
+
 
 1. Imperative Queues
 
@@ -337,6 +352,10 @@ Example:
  
   
 # Under the Hood
+![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/R5.png)
+
+***
+
 
 ### 1. Lang
 
@@ -385,6 +404,10 @@ Racket is Language- Oriented Program. Racket is ideal for LOP because of its mac
 Before taking this course, I didn't even know there is a language named Racket. To complete these journal entries and assignments, it took me a lot of time to find resources. It was interesting to learn this language as it is quite different from languages like javascript, python. But, I don't think I will ever use this language in the future. Overall, it was a good learning experience though. 
 
 # References
+![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/R6.png)
+
+***
+
 - https://en.wikipedia.org/wiki/Racket_(programming_language)
 - https://home.adelphi.edu/~siegfried/cs270/270rl6.html
 - https://bootstrapworld.org/blog/software/FunctionalLanguages.shtml
