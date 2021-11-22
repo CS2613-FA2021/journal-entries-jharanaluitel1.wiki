@@ -34,6 +34,11 @@ _ The following are not expressions (even if they look like expressions):_
 
 # Supported Paradigms
 
+The supported paradigms of Racket are:
+ - functional programming
+- Functional Reactive Programming (FRP)
+- Object-oriented programming
+- Language Oriented Programming 
 
 
 # Data Structure and Libraries
