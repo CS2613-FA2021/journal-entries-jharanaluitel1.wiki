@@ -1,5 +1,6 @@
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/R1.png)
 
+
 ***
 
 
@@ -397,9 +398,12 @@ Some Buttons:
 
 # Why Racket
 
+![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/why.png)
+
 Racket is Language- Oriented Program. Racket is ideal for LOP because of its macro system. Macros are indis­pens­able for making languages because they make compiler-style code trans­for­ma­tions easy. Racket’s macro system is better than any other.
 
 # My Opinion
+ ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/op.png)
 
 Before taking this course, I didn't even know there is a language named Racket. To complete these journal entries and assignments, it took me a lot of time to find resources. It was interesting to learn this language as it is quite different from languages like javascript, python. But, I don't think I will ever use this language in the future. Overall, it was a good learning experience though. 
 
