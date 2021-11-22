@@ -26,18 +26,20 @@ expression --> < exp > =	 < var >
 			|(cond ( < exp > < exp > ) .. else < exp > ))
 
 ``` 
-Expression examples
-	Symbol	---> 'all 
-	variable --->	x
-	program application ---> (x x)
 
-	
-_ The following are not expressions (even if they look like expressions):_
-(f define)	- uses define like a variable
+Expression examples:
 
-(cond x)	- cond without a pair of expressions
+	**Symbol**	---> 'all 
+	**variable **--->	x
+	**program application **---> (x x)
 
-( )		- nothing in the parentheses
+The following are NOT expressions (even if they look like expressions):
+
+**(f define)**	- uses define like a variable
+
+**(cond x)**	- cond without a pair of expressions
+
+**( )**	- nothing in the parentheses
 
 ## Operators
 
@@ -62,7 +64,7 @@ Function types are constructed using ->, where the last type is the result type 
 
 Sometimes a value can be one of several types. To specify this, we can use a union type, written with the type constructor U.
 
-```
+```racket
 > (let ([a-number 37])
     (if (even? a-number)
         'yes
@@ -96,7 +98,7 @@ Recursive types are types whose definitions refer to themselves. This allows a t
 The for family of syntactic forms support iteration over sequences. Lists, vectors, strings, byte strings, input ports, and hash tables can all be used as sequences, and constructors like in-range offer even more kinds of sequences.
 A for loop iterates through the sequence produced by the sequence-expr. For each element of the sequence, for binds the element to id, and then it evaluates the bodys for side effects.
 
-```
+```racket
 Examples:
 > (for ([i '(1 2 3)])
     (display i))
@@ -114,7 +116,7 @@ a...b...c...
 1. Equality
 Equality is the concept of whether two values are “the same.” Racket supports a few different kinds of equality by default, though equal? is preferred for most use cases.
 
-```` racket
+````racket
 (equal? v1 v2) → boolean?
 
   v1 : any/c
@@ -124,7 +126,7 @@ Equality is the concept of whether two values are “the same.” Racket support
   2. Booleans
 True and false booleans are represented by the values #t and #f, respectively, though operations that depend on a boolean value typically treat anything other than #f as true. The #t value is always eq? to itself, and #f is always eq? to itself.
 
-```
+```racket
 (boolean? v) → boolean?
 
   v : any/c
@@ -143,7 +145,7 @@ A string can be mutable or immutable. When an immutable string is provided to a 
 
 Characters range over Unicode scalar values, which includes characters whose values range from #x0 to #x10FFFF, but not including #xD800 to #xDFFF. The scalar values are a subset of the Unicode code points.
 
-```
+```racket
 (char? v) → boolean?
 
   v : any/c
@@ -154,7 +156,7 @@ Characters range over Unicode scalar values, which includes characters whose val
 
 The two procedures string->uninterned-symbol and gensym generate uninterned symbols, i.e., symbols that are not eq?, eqv?, or equal? to any other symbol, although they may print the same as other symbols.
 
-```` python
+````racket
 (symbol? v) → boolean?
 
   v: any/c
