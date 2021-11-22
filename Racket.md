@@ -35,10 +35,72 @@ _ The following are not expressions (even if they look like expressions):_
 # Supported Paradigms
 
 The supported paradigms of Racket are:
- - functional programming
+ - Functional programming
+
+Racket is what is called a functional programming language. It treats functions, variables and numbers in a way very similar to math, which makes comprehending program behavior easier for students with little to no programming background. Functional languages reinforce - rather than undermine - the math that students already need to learn in school.
+
+```racket
+x = 0       // Create a variable called x and set it to 0 
+x = x + 1   // Increase x by 1
+
+```
+
 - Functional Reactive Programming (FRP)
+
+Functional reactive programming (FRP) is a programming paradigm for reactive programming (asynchronous dataflow programming) using the building blocks of functional programming (e.g. map, reduce, filter). FRP has been used for programming graphical user interfaces (GUIs), robotics, games, and music, aiming to simplify these problems by explicitly modeling time.
+
+```racket
+planNow :: Event (IO a) -> IO (Event a)
+
+```
+
 - Object-oriented programming
+
+Racket supports Object Oriented programming where there is a class. A class specifies a collection of fields; a collection of methods; initial value expressions for the fields; and initialization variables that are bound to initialization arguments. The class system allows a program to define a new class (a derived class) in terms of an existing class (the superclass) using inheritance, overriding and augmenting. All fields in the newly created object are initially bound to the special #<undefined> value
+
+```racket
+(define book-class%
+  (class object%
+    (field (pages 5))
+    (define/public (letters)
+      (* pages 500))
+    (super-new)))
+```
+
+
 - Language Oriented Programming 
+- Imperative Programming
+
+Racket supports imperative programming with a mutable state. Typed Racket allows mutable variables, but does not use them.
+
+Mutable Vectors  
+
+```racket
+(: vector-set! : (All (a) (Vectorof a) Integer a -> Void))
+``` 
+Sequencing operations
+
+```racket
+(begin exp1 exp2 ... expn)
+```
+
+Mutable structs
+
+```
+(define-struct Pt
+  ([x : Real] [y : Real])
+  #:mutable)
+```
+
+Input/Output
+
+```
+(: read-line : -> (U String EOF))
+(: eof-object? : Any -> Boolean : EOF)
+```
+
+
+
 
 
 # Data Structure and Libraries
@@ -102,3 +164,5 @@ Racket is Language- Oriented Program. Racket is ideal for LOP because of its mac
 # References
 - https://en.wikipedia.org/wiki/Racket_(programming_language)
 - https://home.adelphi.edu/~siegfried/cs270/270rl6.html
+- https://bootstrapworld.org/blog/software/FunctionalLanguages.shtml
+- https://en.wikipedia.org/wiki/Functional_reactive_programming
