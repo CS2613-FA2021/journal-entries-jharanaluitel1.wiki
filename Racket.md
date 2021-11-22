@@ -31,6 +31,81 @@ _ The following are not expressions (even if they look like expressions):_
 
 ( )		- nothing in the parentheses
 
+## Operators
+
+Some of the operators are: `*` , `-` ,  `+`, `< `, `<=`, `=`, `/`, `>`,  `>=`, `abs`,  `add1`, `complex?`,  `conjugate` .
+
+## Data Type
+
+1. Basic Type: 
+
+The most basic types in Typed Racket are those for primitive data, such as `True` and `False` for booleans, String for strings, and Char for characters. 
+
+2. Function Types:
+
+Function types are constructed using ->, where the last type is the result type and the others are the argument types.
+
+```racket
+(-> Number Number)
+(-> String String Boolean)
+(-> Char (Values String Natural))
+```
+3. Union Types
+
+Sometimes a value can be one of several types. To specify this, we can use a union type, written with the type constructor U.
+
+```
+> (let ([a-number 37])
+    (if (even? a-number)
+        'yes
+        'no))
+- : (U 'no 'yes)
+
+'no
+```
+
+4. Recursive Types
+
+Recursive types are types whose definitions refer to themselves. This allows a type to describe an infinite family of data. For example, this is the type of binary tree of numbers.
+
+```racket
+(define-type BinaryTree (U Number (Pair BinaryTree BinaryTree)))
+```
+
+5. To annotate a new structure type property created by make-struct-type-property, it must be defined via define-values at the top level or module level:
+
+```racket
+> (: prop:foo (Struct-Property (-> Self Number)))
+> (: foo-pred (-> Any Boolean : (Has-Struct-Property prop:foo)))
+> (: foo-accessor (-> (Has-Struct-Property prop:foo)
+                      (Some (X) (-> X Number) : #:+ X)))
+> (define-values (prop:foo foo-pred foo-accessor)
+                 (make-struct-type-property 'foo))
+```
+
+## Iterations and Comprehensions
+
+The for family of syntactic forms support iteration over sequences. Lists, vectors, strings, byte strings, input ports, and hash tables can all be used as sequences, and constructors like in-range offer even more kinds of sequences.
+A for loop iterates through the sequence produced by the sequence-expr. For each element of the sequence, for binds the element to id, and then it evaluates the bodys for side effects.
+
+```
+Examples:
+> (for ([i '(1 2 3)])
+    (display i))
+123
+
+> (for ([i "abc"])
+    (printf "~a..." i))
+a...b...c...
+
+> (for ([i 4])
+    (display i))
+0123
+
+```
+
+
+
 
 # Supported Paradigms
 
@@ -170,7 +245,7 @@ The two procedures string->uninterned-symbol and gensym generate uninterned symb
 
   v: any/c
 ````
-https://docs.racket-lang.org/reference/symbols.html
+
   
 # Under the Hood
 
@@ -183,3 +258,5 @@ Racket is Language- Oriented Program. Racket is ideal for LOP because of its mac
 - https://home.adelphi.edu/~siegfried/cs270/270rl6.html
 - https://bootstrapworld.org/blog/software/FunctionalLanguages.shtml
 - https://en.wikipedia.org/wiki/Functional_reactive_programming
+- https://docs.racket-lang.org/reference/symbols.html
+- https://docs.racket-lang.org/guide/for.html
