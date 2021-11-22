@@ -338,6 +338,44 @@ Example:
   
 # Under the Hood
 
+### 1. Lang
+
+Under the hood, the `#lang` line works by discov­ering the reader for the language, which is a Racket func­tion. Racket passes all the source code after the #lang line to the reader func­tion, which returns code describing a module. Racket then replaces the source code with this new module code, and eval­u­a­tion continues from there. The `#lang` line that starts a Racket module declares the base language of the module. By “Racket,” we usually mean #lang followed by the base language racket or racket/base (of which racket is an extension). The Racket distribution provides additional languages, including the following:
+
+1. `typed/racket` — like racket, but statically typed;
+
+2. `lazy` — like racket/base, but avoids evaluating an expression until its value is needed;
+
+3. `frtime` — changes evaluation in an even more radical way to support reactive programming; 
+
+Every Racket source file begins with a #lang line. (#lang is pronounced hash-lang.)
+The #lang line spec­i­fies what language should be used to inter­pret the source code in the file.
+There can be only one #lang line per source file. It’s always the first line of code (though it can be preceded by white­space or comments). More broadly, the `#lang` line supports meta­lan­guages that can be chained with another language to add new features.
+Example:
+
+```racket
+#lang racket/base
+#lang at-exp racket/base
+#lang debug racket/base
+```
+
+### 2. DrRacket
+
+DrRacket is a graphical environment for developing programs using the Racket programming languages. DrRacket supports multiple dialects of Racket, as well as some non-Racket languages. You specify a language in one of two ways: Select the **Use the language declared in the source option (via the Language|Choose Language... menu item)**, and then specify a specific language as part of the program usually by starting the definitions-window content with #lang.
+
+**Select the Language|Choose Language... menu item**, and choose a specific language. After changing the language, click Run to reset the language in the interactions window. The bottom-left corner of DrRacket’s main window also has a shortcut menu item for selecting previously selected languages.
+
+The Run button, the Debug button run the program in the definitions window.
+
+Some Buttons:
+
+- The **Go** button is enabled whenever the program is paused.
+- The **Step** button is enabled whenever the program is paused.
+- The **Over** button is only enabled when execution is paused at the start of an expression that is not in tail position. 
+- The **Out** button is only enabled when execution is paused within the context of another expression. 
+
+
+
 # Why Racket
 
 Racket is Language- Oriented Program. Racket is ideal for LOP because of its macro system. Macros are indis­pens­able for making languages because they make compiler-style code trans­for­ma­tions easy. Racket’s macro system is better than any other.
@@ -349,3 +387,5 @@ Racket is Language- Oriented Program. Racket is ideal for LOP because of its mac
 - https://en.wikipedia.org/wiki/Functional_reactive_programming
 - https://docs.racket-lang.org/reference/symbols.html
 - https://docs.racket-lang.org/guide/for.html
+- https://beautifulracket.com/explainer/lang-line.html
+
