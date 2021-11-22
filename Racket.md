@@ -69,6 +69,23 @@ Racket supports Object Oriented programming where there is a class. A class spec
 
 
 - Language Oriented Programming 
+
+Language-oriented program­ming (aka LOP) is the idea of solving a program­ming problem by making a new program­ming language, and then writing a program with the new language. Often, these “little languages” are known as domain-specific languages or DSLs. The racket supports a large spectrum of LOP in a reasonably friction-free and productive manner. The key is its API for the front-end of its implementation, that is, the syntax system, the ability to write compile-time functions, and the possibility to hook such functions into the compiler.
+
+```racket
+(define (bigger-string x)
+  (number->string (add1 x)))
+ 
+(provide
+ (contract-out
+  [bigger-string (-> number? string?)]))
+
+```
+
+
+
+
+
 - Imperative Programming
 
 Racket supports imperative programming with a mutable state. Typed Racket allows mutable variables, but does not use them.
