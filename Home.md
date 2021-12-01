@@ -9,4 +9,5 @@ Welcome to the journal-entries-jharanaluitel1 wiki!
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/racket.svg)
 
 ## [Matlab/Octave](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/wiki/Matlab/Octave)
+![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/m1.png)
 
