@@ -5,6 +5,17 @@ MATLAB (an abbreviation of "MATrix LABoratory") is a proprietary multi-paradigm 
 ## Syntax & Semantics
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/ms.png)
 
+In MATLAB, these statements are equivalent:
+
+load durer.mat        % Command syntax
+load('durer.mat')     % Function syntax
+This equivalence is sometimes referred to as command-function duality.
+
+All functions support this standard function syntax:
+
+[output1, ..., outputM] = functionName(input1, ..., inputN)
+In function syntax, inputs can be data, variables, and even MATLAB expressions.
+
 ## Supported Paradigms
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/ms1.png)
 
