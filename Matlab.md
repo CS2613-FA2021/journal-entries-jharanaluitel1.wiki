@@ -20,7 +20,6 @@ In function syntax, inputs can be data, variables, and even MATLAB expressions.
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/ms1.png)
 
 
-
 ## Data Structure and Libraries
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/md.png)
 
