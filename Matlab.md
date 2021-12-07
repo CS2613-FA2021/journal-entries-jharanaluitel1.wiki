@@ -73,7 +73,23 @@ xlabel('x')
 ylabel('sin(x)')
 title('Plot of the Sine Function')
 ```
+![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/Screen%20Shot%202021-12-07%20at%201.54.51%20PM.png)
 
+b) Bar Graph
+
+```matlab
+y = [75 91 105 123.5 131 150 179 203 226 249 281.5];
+bar(y)
+```
+![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/barGraph.png)
+
+c) Pie Chart
+
+```matlab
+X = [1 3 0.5 2.5 2];
+pie(X)
+```
+![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/pieChart.png)
 
 
 ## Supported Paradigms
