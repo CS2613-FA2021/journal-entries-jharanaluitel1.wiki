@@ -131,13 +131,20 @@ Procedural programming is a programming paradigm built around the idea that prog
 ## Under the Hood
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/mU.png)
 
+MATLAB works with fixed-size memory chunks. When you create a new matrix, say with the zeros function, you allocate just enough for the matrix and its meta-data. MATLAB works with matrices. Matrices normally do not change much, but they do often get used to creating new matrices. Having fixed-size arrays and a good allocation mechanism is therefore much more important than anticipating a user's desire to expand arrays. The MATLAB profiler will tell you as much if you try putting a matrix concatenation into a loop. Experimenting will show you that the profiler is not lying. It is simply not the purpose of the language.
+
+Vectorization is one of the core concepts of MATLAB. With one command it lets you process all elements of an array, avoiding loops and making your code more readable and efficient.
+For data stored in numerical arrays, most MATLAB functions are inherently vectorized. Often, however, your data may not be stored in a simple numerical array. Instead, it could be stored in cell arrays, structures, or structure arrays.
+
+
 ## Why Matlab?
 Matlab helps in exploring, modeling, and analyzing data. It helps to visualize and explore data. It helps in designing algorithms for desktop and embedded applications. It is useful to perform large-scale computations and parallelize simulations using multicore desktops, GPUs, clusters, and clouds.  MATLAB can be used with Python, C/C++, Fortran, Java, and other languages.
 
 ## References
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/mR.png)
 
-https://www.mathworks.com/help/symbolic/create-symbolic-numbers-variables-and-expressions.html
-https://www.mathworks.com/support/search.html?q=operators&page=1
-https://www.mathworks.com/help/matlab/creating_plots/using-high-level-plotting-functions.htmlhttps://en.wikipedia.org/wiki/MATLAB
-https://www.mathworks.com/help/matlab/matlab_oop/why-use-object-oriented-design.html#:~:text=Approaches%20to%20Writing%20MATLAB%20Programs,-Creating%20software%20applications&text=Procedural%20programs%20pass%20data%20to,other%20via%20the%20object's%20interface.
+- https://www.mathworks.com/help/symbolic/create-symbolic-numbers-variables-and-expressions.html
+- https://www.mathworks.com/support/search.html?q=operators&page=1
+- https://www.mathworks.com/help/matlab/creating_plots/using-high-level-plotting-functions.htmlhttps://en.wikipedia.org/wiki/MATLAB
+- https://www.mathworks.com/help/matlab/matlab_oop/why-use-object-oriented-design.html#:~:text=Approaches%20to%20Writing%20MATLAB%20Programs,-Creating%20software%20applications&text=Procedural%20programs%20pass%20data%20to,other%20via%20the%20object's%20interface.
+- https://www.mathworks.com/company/newsletters/articles/new-functions-for-vectorizing-operations-on-any-data-type.html
