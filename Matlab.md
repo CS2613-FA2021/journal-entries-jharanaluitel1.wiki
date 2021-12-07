@@ -96,9 +96,33 @@ pie(X)
 
 ### 1. Cell Array
 
+A cell array is a data type with indexed data containers called cells, where each cell can contain any type of data. Cell arrays commonly contain either list of text, combinations of text and numbers, or numeric arrays of different sizes. Refer to sets of cells by enclosing indices in smooth parentheses, (). Access the contents of cells by indexing with curly braces, {}.
+
+```matlab
+C = {1,2,3;
+     'text',rand(5,10,2),{11; 22; 33}}
+```
+```matlab
+C=2×3 cell array
+    {[   1]}    {[          2]}    {[     3]}
+    {'text'}    {5x10x2 double}    {3x1 cell}
+```
 
 ### 2. Vectors
+
+In MATLAB a vector is a matrix with either one row or one column. The distinction between row vectors and column vectors is essential. Many programming errors are caused by using a row vector where a column vector is required, and vice versa.
+MATLAB vectors are used in many situations, e.g., creating x-y plots, that do not fall under the rubric of linear algebra. In these contexts, a vector is just a convenient data structure. MATLAB still enforces the rules of linear algebra so paying attention to the details of vector creation and manipulation is always important.
+
+
 ### 3. Structures
+
+A Structure is one of the 5 data types in programming. A structure is used to represent information about something more complicated than a single number, character, or boolean can do (and more complicated than an array of the above data types can do). For example, a student can be defined by his or her name, GPA, age, uid, etc. Each of these pieces of information should be labeled with an easily understood descriptive title, and then combined to form a whole (the structure). A structure array is a data type that groups related data using data containers called fields. Each field can contain any type of data. Access data in a structure using dot notation of the form struct name.fieldName. 
+
+```matlab 
+ student.name = 'Jharana'; 
+ student.gpa  = 4.0; 
+```
+
 ### 4. Matrices
 
 The most basic MATLAB data structure is the matrix. A matrix is a two-dimensional, rectangular array of data elements arranged in rows and columns. The elements can be numbers, logical values (true or false), dates and times, strings, or some other MATLAB data type.
@@ -157,6 +181,10 @@ For data stored in numerical arrays, most MATLAB functions are inherently vector
 
 ## Why Matlab?
 Matlab helps in exploring, modeling, and analyzing data. It helps to visualize and explore data. It helps in designing algorithms for desktop and embedded applications. It is useful to perform large-scale computations and parallelize simulations using multicore desktops, GPUs, clusters, and clouds.  MATLAB can be used with Python, C/C++, Fortran, Java, and other languages.
+
+## My Opinion
+
+This was my first time using MATLAB. I found it quite interesting and similar to python. It was easy to wrap my head around different concepts. MATLAB is very useful for graphing and for mathematical calculation. More than CS students, I think it will be more useful to Engineering students. Unlike java and python, you will have to pay to use MATLAB so this is one of the downsides. Personally, I don't think I will use MATLAB in the future but it was a very good learning experience.
 
 ## References
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/mR.png)
