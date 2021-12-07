@@ -5,7 +5,7 @@ MATLAB (an abbreviation of "MATrix LABoratory") is a proprietary multi-paradigm 
 ## Syntax & Semantics
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/ms.png)
 
-1. Operators
+### 1. Operators
 
 a) Logical Operators: `&`, `|`,`&&`,`||`, `~`
 
@@ -13,9 +13,68 @@ b) Arithmetic Operators: `+`,`-`,`*`,`/`,`.*`,`./`,`^`
 
 c) Relational Operators: `==`, `~=`,`>`,`>=`,`<`,`<=`
 
-2. Variables
-3. Comments
-4. Graphing
+### 2. Variables
+In the MATLAB environment, every variable is an array or matrix. Variables must have values before they are used. When an expression returns a result that is not assigned to any variable, the system assigns it to a variable named ans, which can be used later. The data type should no be assigned.
+
+Assigning a variable:
+
+```matlab 
+a = 5	       % defining a and initializing it with a value
+```
+
+The who command displays all the variable names you have used.
+
+``` who ```
+MATLAB will execute the above statement and return the following result 
+
+```matlab
+Your variables are:
+a    ans  b    c   
+
+```
+
+### 3. Comments
+To add comments to MATLAB code, use the percent (%) symbol. Comment lines can appear anywhere in a code file, and you can append comments to the end of a line of code.
+
+For example:
+
+```matlab
+% Add up all the vector elements.
+a = sum(b)           % Use the sum function.
+
+```
+To comment out multiple lines of code, use the block comment operators, %{ and %}. The %{ and %} operators must appear alone on the lines that immediately precede and follow the block of help text.
+
+```matlab
+a = magic(3);
+%{
+sum(a)
+diag(a)
+sum(diag(a))
+%}
+sum(diag(fliplr(a)))
+```
+
+### 4. Graphing
+
+a) Plotting
+
+Create a two-dimensional line plot using the plot function. For example, plot the value of the sine function from 0 to 2π.
+
+```matlab
+x = linspace(0,2*pi,100);
+y = sin(x);
+plot(x,y)
+```
+Label the axes and add a title.
+
+```matlab
+xlabel('x')
+ylabel('sin(x)')
+title('Plot of the Sine Function')
+```
+
+
 
 ## Supported Paradigms
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/ms1.png)
@@ -33,4 +92,6 @@ Matlab helps in exploring, modeling, and analyzing data. It helps to visualize a
 ## References
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/mR.png)
 
-https://en.wikipedia.org/wiki/MATLAB
+https://www.mathworks.com/help/symbolic/create-symbolic-numbers-variables-and-expressions.html
+https://www.mathworks.com/support/search.html?q=operators&page=1
+https://www.mathworks.com/help/matlab/creating_plots/using-high-level-plotting-functions.htmlhttps://en.wikipedia.org/wiki/MATLAB
