@@ -5,16 +5,17 @@ MATLAB (an abbreviation of "MATrix LABoratory") is a proprietary multi-paradigm 
 ## Syntax & Semantics
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/ms.png)
 
-In MATLAB, these statements are equivalent:
+1. Operators
 
-load durer.mat        % Command syntax
-load('durer.mat')     % Function syntax
-This equivalence is sometimes referred to as command-function duality.
+a) Logical Operators: `&`, `|`,`&&`,`||`, `~`
 
-All functions support this standard function syntax:
+b) Arithmetic Operators: `+`,`-`,`*`,`/`,`.*`,`./`,`^`
 
-[output1, ..., outputM] = functionName(input1, ..., inputN)
-In function syntax, inputs can be data, variables, and even MATLAB expressions.
+c) Relational Operators: `==`, `~=`,`>`,`>=`,`<`,`<=`
+
+2. Variables
+3. Comments
+4. Graphing
 
 ## Supported Paradigms
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/ms1.png)
@@ -25,6 +26,9 @@ In function syntax, inputs can be data, variables, and even MATLAB expressions.
 
 ## Under the Hood
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/mU.png)
+
+## Why Matlab?
+Matlab helps in exploring, modeling, and analyzing data. It helps to visualize and explore data. It helps in designing algorithms for desktop and embedded applications. It is useful to perform large-scale computations and parallelize simulations using multicore desktops, GPUs, clusters, and clouds.  MATLAB can be used with Python, C/C++, Fortran, Java, and other languages.
 
 ## References
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/mR.png)
