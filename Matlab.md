@@ -91,13 +91,42 @@ pie(X)
 ```
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/pieChart.png)
 
+## Data Structure and Libraries
+![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/md.png)
 
 ## Supported Paradigms
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/ms1.png)
 
+1. Functional Programming
 
-## Data Structure and Libraries
-![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/md.png)
+Functional programming is a programming paradigm where programs are constructed by applying and composing functions. It is a declarative programming paradigm in which function definitions are trees of expressions that map values to other values, rather than a sequence of imperative statements which update the running state of the program. In functional programming, functions are treated as first-class citizens, meaning that they can be bound to names, passed as arguments, and returned from other functions, just as any other data type can.
+
+```matlab
+%Anonymous Function Recursion
+fib = @(f, n) iif(n <= 2, 1, ...                      % First two numbers
+                  true,   @() f(f, n-1) + f(f, n-2)); % All later numbers
+
+```
+
+2. Object-Oriented Programming
+
+Object-oriented programming (OOP) allows you to group the solver’s configuration parameters (properties) with its functions (methods) into a single definition, or class. Everything a user will need to properly execute this solver is defined in this class.
+An object is an instance of a class. When a program executes, the object is created based on its class definition and behaves in the way defined by the class. In MATLAB, you can create objects that model the behavior of devices and systems in the real world.
+
+Example:
+
+```matlab
+>> a = sads;
+```
+
+```matlab
+>> a.NumSensors = 16;
+```
+
+3. Procedural Programming
+
+Procedural programming is a programming paradigm built around the idea that programs are sequences of instructions to be executed. They focus heavily on splitting up programs into named sets of instructions called procedures, analogous to functions. Procedural programs pass data to functions, which perform the necessary operations on the data. In MATLAB programs usually call a sequence of functions, each one of which is passed data, and then returns modified data. Each function performs an operation or many operations on the data.
+
 
 ## Under the Hood
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/mU.png)
@@ -111,3 +140,4 @@ Matlab helps in exploring, modeling, and analyzing data. It helps to visualize a
 https://www.mathworks.com/help/symbolic/create-symbolic-numbers-variables-and-expressions.html
 https://www.mathworks.com/support/search.html?q=operators&page=1
 https://www.mathworks.com/help/matlab/creating_plots/using-high-level-plotting-functions.htmlhttps://en.wikipedia.org/wiki/MATLAB
+https://www.mathworks.com/help/matlab/matlab_oop/why-use-object-oriented-design.html#:~:text=Approaches%20to%20Writing%20MATLAB%20Programs,-Creating%20software%20applications&text=Procedural%20programs%20pass%20data%20to,other%20via%20the%20object's%20interface.
