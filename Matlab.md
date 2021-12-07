@@ -94,10 +94,28 @@ pie(X)
 ## Data Structure and Libraries
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/md.png)
 
+### 1. Cell Array
+
+
+### 2. Vectors
+### 3. Structures
+### 4. Matrices
+
+The most basic MATLAB data structure is the matrix. A matrix is a two-dimensional, rectangular array of data elements arranged in rows and columns. The elements can be numbers, logical values (true or false), dates and times, strings, or some other MATLAB data type.
+Even a single number is stored as a matrix. 
+
+Example:
+
+```matlab
+A = 100;
+whos A
+```
+
+
 ## Supported Paradigms
 ![](https://github.com/CS2613-FA2021/journal-entries-jharanaluitel1/blob/main/ms1.png)
 
-1. Functional Programming
+### 1. Functional Programming
 
 Functional programming is a programming paradigm where programs are constructed by applying and composing functions. It is a declarative programming paradigm in which function definitions are trees of expressions that map values to other values, rather than a sequence of imperative statements which update the running state of the program. In functional programming, functions are treated as first-class citizens, meaning that they can be bound to names, passed as arguments, and returned from other functions, just as any other data type can.
 
@@ -108,7 +126,7 @@ fib = @(f, n) iif(n <= 2, 1, ...                      % First two numbers
 
 ```
 
-2. Object-Oriented Programming
+### 2. Object-Oriented Programming
 
 Object-oriented programming (OOP) allows you to group the solver’s configuration parameters (properties) with its functions (methods) into a single definition, or class. Everything a user will need to properly execute this solver is defined in this class.
 An object is an instance of a class. When a program executes, the object is created based on its class definition and behaves in the way defined by the class. In MATLAB, you can create objects that model the behavior of devices and systems in the real world.
@@ -123,7 +141,7 @@ Example:
 >> a.NumSensors = 16;
 ```
 
-3. Procedural Programming
+### 3. Procedural Programming
 
 Procedural programming is a programming paradigm built around the idea that programs are sequences of instructions to be executed. They focus heavily on splitting up programs into named sets of instructions called procedures, analogous to functions. Procedural programs pass data to functions, which perform the necessary operations on the data. In MATLAB programs usually call a sequence of functions, each one of which is passed data, and then returns modified data. Each function performs an operation or many operations on the data.
 
